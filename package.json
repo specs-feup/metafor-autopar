@@ -23,8 +23,10 @@
   "files": [
     "dist",
     "fortran",
+    "isl-engine",
     "scripts",
     "src",
+    "setup.js",
     ".gitignore",
     "LICENSE",
     "package-lock.json",
